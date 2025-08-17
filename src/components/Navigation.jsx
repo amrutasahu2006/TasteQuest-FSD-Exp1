@@ -17,6 +17,7 @@ const Navigation = ({ darkMode }) => {
     { name: 'Home', href: '#home' },
     { name: 'Menu', href: '#menu' },
     { name: 'Gallery', href: '#gallery' },
+    { name: 'Food Journey', href: '#food-journey' },
     { name: 'About', href: '#about' },
     { name: 'Contact', href: '#contact' }
   ]

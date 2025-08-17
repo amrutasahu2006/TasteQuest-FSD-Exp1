@@ -3,6 +3,7 @@ import Navigation from './components/Navigation'
 import Hero from './components/Hero'
 import Menu from './components/Menu'
 import Gallery from './components/Gallery'
+import FoodJourney from './components/FoodJourney'
 import About from './components/About'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
@@ -47,6 +48,7 @@ function App() {
       <Hero />
       <Menu />
       <Gallery />
+      <FoodJourney />
       <About />
       <Contact />
       <Footer />
